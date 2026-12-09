@@ -1,0 +1,1 @@
+D:\Unity projects\Virtual Pet AR\Library\Bee\Android\Prj\IL2CPP\Gradle\unityLibrary\build\intermediates\cxx\RelWithDebInfo\2a4q1v3y\obj\arm64-v8a

@@ -1,0 +1,5 @@
+D:/Unity projects/Virtual Pet AR/.utmp/RelWithDebInfo/2a4q1v3y/arm64-v8a/CMakeFiles/edit_cache.dir
+D:/Unity projects/Virtual Pet AR/.utmp/RelWithDebInfo/2a4q1v3y/arm64-v8a/CMakeFiles/rebuild_cache.dir
+D:/Unity projects/Virtual Pet AR/.utmp/RelWithDebInfo/2a4q1v3y/arm64-v8a/GameActivity/CMakeFiles/game.dir
+D:/Unity projects/Virtual Pet AR/.utmp/RelWithDebInfo/2a4q1v3y/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+D:/Unity projects/Virtual Pet AR/.utmp/RelWithDebInfo/2a4q1v3y/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
